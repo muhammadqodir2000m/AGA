@@ -1,0 +1,321 @@
+/* === Hero секциясининг асосий контейнери === */
+.hero_section {
+  width: 100%;
+  height: 100vh; 
+  position: relative;
+  overflow: hidden; 
+}
+
+/* Фон расмини жойлаштириш ва унинг хоссалари */
+.hero_background {
+  width: 100%;
+  height: 100%;
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1; 
+}
+
+/* Фон устидаги overlay */
+.hero_overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); 
+  z-index: 2;
+}
+
+/* Контент */
+.hero_content {
+  position: relative;
+  z-index: 3; 
+  color: white; 
+  text-align: center;
+  max-width: 800px; 
+  padding: 20px;
+  animation: fadeIn 1.5s ease-out forwards; 
+}
+
+/* Сарлавҳа */
+.hero_title {
+  font-size: 3.5em; 
+  margin-bottom: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); 
+}
+
+/* Тавсиф */
+.hero_description {
+  font-size: 1.2em;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Тугмачалар контейнери */
+.hero_buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px; 
+  flex-wrap: wrap;
+}
+
+/* Modal учун стиллар */
+.modal_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal_content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  color: black;
+}
+
+.modal_content h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.modal_content button {
+  cursor: pointer;
+}
+
+.modal_content button[type="button"] {
+  background-color: #ccc;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.modal_content button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.modal_content button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+/* === Modal overlay ва контейнер === */
+.modal_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal_content {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  color: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Заголовок */
+.modal_content h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 1.8em;
+  color: #007bff;
+  text-align: center;
+}
+
+/* Форма ва input стиллари */
+.info_form label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+  font-size: 1em;
+  color: #333;
+}
+
+.info_form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+.info_form input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+}
+
+/* Тугмачалар */
+.form_buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.cancel_button {
+  background-color: #ccc;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cancel_button:hover {
+  background-color: #b3b3b3;
+}
+
+.hero_button.primary {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero_button.primary:hover {
+  background-color: #0056b3;
+}
+
+/* Форманинг кичик экранларда яхшироқ кўриниши учун */
+@media (max-width: 480px) {
+  .modal_content {
+    padding: 25px 20px;
+  }
+  .form_buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .form_buttons button {
+    width: 100%;
+  }
+}
+
+
+/* Умумий тугмача стили (button ва <a>) */
+.hero_button {
+  display: inline-block;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+/* Асосий тугмача */
+.hero_button.primary {
+  background-color: #007bff; 
+  color: white;
+  border: 2px solid #007bff;
+}
+
+.hero_button.primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Иккинчи даражали тугмача */
+.hero_button.secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.hero_button.secondary:hover {
+  background-color: white;
+  color: #007bff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* === Мобилга мослаштириш === */
+@media (max-width: 768px) {
+  .hero_title {
+    font-size: 2.5em; 
+  }
+
+  .hero_description {
+    font-size: 1em;
+  }
+
+  .hero_buttons {
+    flex-direction: column; 
+    gap: 15px;
+  }
+
+  .hero_button {
+    width: 80%; 
+    margin: 0 auto; 
+  }
+}
+
+@media (max-width: 480px) {
+  .hero_title {
+    font-size: 2em;
+  }
+
+  .hero_description {
+    font-size: 0.9em;
+  }
+
+  .hero_button {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+}
+
+/* Анимация */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

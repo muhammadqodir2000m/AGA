@@ -1,0 +1,88 @@
+{
+  "form": {
+    "title": "Enter Information",
+    "nameLabel": "Name:",
+    "ageLabel": "Age:",
+    "phoneLabel": "Phone number:",
+    "namePlaceholder": "Enter your name",
+    "agePlaceholder": "Enter your age",
+    "phonePlaceholder": "+998901234567",
+    "cancelButton": "Cancel",
+    "submitButton": "Submit",
+    "alertFillFields": "Please fill in all fields!",
+    "alertSuccess": "Information sent! ✅",
+    "alertError": "An error occurred ❌",
+    "alertConnectionError": "Failed to connect to Telegram ❌",
+    "heroTitle": "Your desired headline",
+    "heroDescription": "Here you can put a brief and attractive description about your services, products, or company.",
+    "buttonDetails": "More details"
+  },
+  "menu": {
+    "logo": "Escape.",
+    "home": "Home",
+    "categories": "Categories",
+    "about": "About Us",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "featuredPosts": {
+    "title": "Featured Posts",
+    "post1": {
+      "title": "First Post",
+      "description": "This is the description of the first post",
+      "author": "Author 1",
+      "date": "2025-10-16"
+    },
+    "post2": {
+      "title": "Second Post",
+      "description": "This is the description of the second post",
+      "author": "Author 2",
+      "date": "2025-10-16",
+      "category": "News"
+    }
+  },
+  "button_uz": "Uzbek",
+  "button_ru": "Russian",
+  "button_en": "English",
+  "header_recent": "Latest Articles",
+  "posts": [
+    {
+      "title": "Technology Advancement",
+      "desc": "Today, technology is an inseparable part of our lives. New gadgets and apps emerge every single day."
+    },
+    {
+      "title": "Beauty of Nature",
+      "desc": "Green nature has a calming effect on the human mind. Walking among trees and flowers refreshes the soul."
+    },
+    {
+      "title": "Knowledge is Power",
+      "desc": "Education is vital for everyone. It opens new opportunities and helps us find our role in society."
+    },
+    {
+      "title": "Modern Design",
+      "desc": "Modern design trends rely on minimalism. Black and white tones are increasingly popular."
+    },
+    {
+      "title": "Healthy Lifestyle",
+      "desc": "Regular exercise and proper nutrition boost your energy and strengthen your health."
+    },
+    {
+      "title": "Youth and Innovation",
+      "desc": "The youth are a source of fresh ideas and innovation. Supporting them is key to a progressive society."
+    }
+  ],
+  "newsletter": {
+    "stayInTouch": "Stay in Touch",
+    "enterEmail": "Enter your email address",
+    "submit": "Submit",
+    "alertFillEmail": "Please enter your email!",
+    "alertEmailSuccess": "Email sent successfully! ✅",
+    "alertError": "An error occurred ❌",
+    "alertConnectionError": "Failed to connect to Telegram ❌",
+    "newEmailReceived": "New email received",
+    "home": "Home",
+    "categories": "Categories",
+    "about": "About Us",
+    "contact": "Contact"
+  }
+}

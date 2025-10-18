@@ -1,0 +1,239 @@
+/* === Асосий Навигация (Header) Стили === */
+.header {
+  background-color: transparent;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 0 20px;
+  transition: background-color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.header.scrolled {
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: fixed;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Логотип */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.header.scrolled .logo {
+  color: #333;
+}
+
+/* Контейнер: Навигация ва тил танловчи */
+.header_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Ўнгдаги элементлар */
+.right_controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* === Тил танловчи === */
+.lang_select {
+  padding: 8px 14px;
+  font-size: 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23ffffff%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13.2-5.4H18.7a17.6%2017.6%200%200%200-13.2%205.4A17.6%2017.6%200%200%200%200%2082.6c0%204.8%201.7%209.3%205.1%2012.7l124%20124c4.6%204.6%2010.6%207%2016.7%207s12.1-2.4%2016.7-7l124-124c4.5-4.5%207-10.5%207-16.9%200-4.8-1.7-9.3-5.1-12.7z%22/%3E%3C/svg%3E');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px auto;
+  padding-right: 30px;
+}
+
+.lang_select:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: white;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.header.scrolled .lang_select {
+  background-color: #f0f0f0;
+  color: #333;
+  border-color: #ccc;
+  box-shadow: none;
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007bff%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13.2-5.4H18.7a17.6%2017.6%200%200%200-13.2%205.4A17.6%2017.6%200%200%200%200%2082.6c0%204.8%201.7%209.3%205.1%2012.7l124%20124c4.6%204.6%2010.6%207%2016.7%207s12.1-2.4%2016.7-7l124-124c4.5-4.5%207-10.5%207-16.9%200-4.8-1.7-9.3-5.1-12.7z%22/%3E%3C/svg%3E');
+}
+
+/* === Навигация === */
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.nav_item a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 5px 0;
+  transition: color 0.3s ease, transform 0.3s ease;
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+.header.scrolled .nav_item a {
+  color: #333;
+}
+
+.nav_item a:hover {
+  color: #c9e0ff;
+  transform: translateY(-2px);
+}
+
+.header.scrolled .nav_item a:hover {
+  color: #0056b3;
+}
+
+.nav_item a.active {
+  color: white;
+  font-weight: 600;
+}
+
+.header.scrolled .nav_item a.active {
+  color: #007bff;
+}
+
+.nav_item a::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  width: 80%;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transform: scaleX(0) translateX(-50%);
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.5, 1);
+}
+
+.header.scrolled .nav_item a::after {
+  background-color: #007bff;
+}
+
+.nav_item a:hover::after,
+.nav_item a.active::after {
+  transform: scaleX(1) translateX(-50%);
+}
+
+/* === Гамбургер Тугмача === */
+.burger_button {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 101;
+  flex-shrink: 0;
+}
+
+.header.scrolled .burger_button {
+  color: #333;
+}
+
+/* === МОБИЛ ВЕРСИЯ (768px ва паст) === */
+@media (max-width: 768px) {
+  .header {
+    height: 60px;
+    padding: 0 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .burger_button {
+    display: block;
+  }
+
+  .lang_select {
+    padding: 5px 20px 5px 8px;
+    font-size: 13px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #333;
+    border-color: #ddd;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007bff%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13.2-5.4H18.7a17.6%2017.6%200%200%200-13.2%205.4A17.6%2017.6%200%200%200%200%2082.6c0%204.8%201.7%209.3%205.1%2012.7l124%20124c4.6%204.6%2010.6%207%2016.7%207s12.1-2.4%2016.7-7l124-124c4.5-4.5%207-10.5%207-16.9%200-4.8-1.7-9.3-5.1-12.7z%22/%3E%3C/svg%3E');
+  }
+
+  .nav {
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    padding: 15px 20px;
+    transition: transform 0.3s ease-in-out;
+    transform: translateY(-150%);
+    opacity: 0;
+    pointer-events: none;
+    text-align: left;
+    gap: 10px;
+  }
+
+  .nav.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav_item a {
+    font-size: 16px;
+    color: #333;
+    padding: 10px 5px;
+    display: block;
+  }
+
+  .nav_item a::after {
+    content: none;
+  }
+
+  .right_controls {
+    gap: 5px;
+  }
+}

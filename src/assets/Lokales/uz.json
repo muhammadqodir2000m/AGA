@@ -1,0 +1,88 @@
+{
+  "form": {
+    "title": "Маълумот киритинг",
+    "nameLabel": "Исм:",
+    "ageLabel": "Ёш:",
+    "phoneLabel": "Телефон рақами:",
+    "namePlaceholder": "Исмингизни киритинг",
+    "agePlaceholder": "Ёшингизни киритинг",
+    "phonePlaceholder": "+998901234567",
+    "cancelButton": "Бекор қилиш",
+    "submitButton": "Юбориш",
+    "alertFillFields": "Илтимос, барча майдонларни тўлдиринг!",
+    "alertSuccess": "Маълумот юборилди! ✅",
+    "alertError": "Хатолик юз берди ❌",
+    "alertConnectionError": "Telegram'га уланиш муваффақиятсиз бўлди ❌",
+    "heroTitle": "Сиз истаган сарлавҳа",
+    "heroDescription": "Бу ерда сизнинг хизматларингиз, маҳсулотларингиз ёки компаниянгиз ҳақидаги қисқача ва жозибадор тавсиф келади.",
+    "buttonDetails": "Батафсил"
+  },
+  "menu": {
+    "logo": "Escape.",
+    "home": "Bosh sahifa",
+    "categories": "Kategoriya",
+    "about": "Biz haqimizda",
+    "contact": "Bog'lanish",
+    "blog": "Blog"
+  },
+  "featuredPosts": {
+    "title": "Tanlangan maqolalar",
+    "post1": {
+      "title": "Birinchi maqola",
+      "description": "Bu birinchi maqola tavsifi",
+      "author": "Muallif 1",
+      "date": "2025-10-16"
+    },
+    "post2": {
+      "title": "Ikkinchi maqola",
+      "description": "Bu ikkinchi maqola tavsifi",
+      "author": "Muallif 2",
+      "date": "2025-10-16",
+      "category": "Yangiliklar"
+    }
+  },
+  "button_uz": "O'zbekcha",
+  "button_ru": "Ruscha",
+  "button_en": "Inglizcha",
+  "header_recent": "So'nggi maqolalar",
+  "posts": [
+    {
+      "title": "Texnologiya taraqqiyoti",
+      "desc": "Bugungi kunda texnologiya hayotimizning ajралмас qismiga aylangan. Har kuni yangidan-yangi qurilmalar va dasturlar paydo bo‘lmoqda."
+    },
+    {
+      "title": "Tabiat go‘zalligi",
+      "desc": "Yashil tabiat inson ruhiyatiga ijobiy ta'sir ko‘rsatadi. Daraxtlar, gullar va daryo bo‘yidagi sayr dam olish uchun eng zo‘r vosita."
+    },
+    {
+      "title": "Ilm – ma’rifat kaliti",
+      "desc": "Ilm olish har bir inson uchun zarur. U orqali biz yangi imkoniyatlarga ega bo‘lamiz va jamiyatda o‘z o‘rnimizni topamiz."
+    },
+    {
+      "title": "Zamonaviy dizayn",
+      "desc": "Bugungi dizayn tendensiyalari minimalizmga asoslangan. Oq va qora ranglar ko‘proq qo‘llaniladi."
+    },
+    {
+      "title": "Sog‘lom turmush tarzi",
+      "desc": "Har kuni sport bilan shug‘ullanish va to‘g‘ri ovqatlanish sizning energiyangizni oshiradi va salomatligingizni mustahkamlaydi."
+    },
+    {
+      "title": "Yoshlar va innovatsiya",
+      "desc": "Yoshlar yangi g‘oyalar va innovatsion fikrlar manbai hisoblanadi. Ularni qo‘llab-quvvatlash jamiyat taraqqiyoti uchun muhim."
+    }
+  ],
+  "newsletter": {
+    "stayInTouch": "Bog'lanishda bo'ling",
+    "enterEmail": "Elektron pochtangizni kiriting",
+    "submit": "Yuborish",
+    "alertFillEmail": "Iltimos, elektron pochtani kiriting!",
+    "alertEmailSuccess": "Email muvaffaqiyatli yuborildi! ✅",
+    "alertError": "Xatolik yuz berdi ❌",
+    "alertConnectionError": "Telegram'ga ulanib bo'lmadi ❌",
+    "newEmailReceived": "Yangi email olindi",
+    "home": "Bosh sahifa",
+    "categories": "Kategoriya",
+    "about": "Biz haqimizda",
+    "contact": "Bog'lanish"
+  }
+}
